@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thread Handoff"
+  short_description: "Save and resume fresh agent threads"
+  default_prompt: "Use $thread-handoff to save the current working state or resume from the latest handoff."
